@@ -57,20 +57,6 @@
     "institution": "The Chinese University of Hong Kong",
     "country": "Hong Kong",
     "region": "Asia",
-    "code": "IERG3844",
-    "title": "Hands-on GenAI Tools: Application Development Project",
-    "url": "https://rgsntl.rgs.cuhk.edu.hk/aqs_prd_applx/Public/tt_dsp_crse_catalog.aspx",
-    "instructors": [
-      "YIP Kit Sang Danny"
-    ],
-    "level": "undergraduate",
-    "year": null,
-    "announced": true
-  },
-  {
-    "institution": "The Chinese University of Hong Kong",
-    "country": "Hong Kong",
-    "region": "Asia",
     "code": "IERG5050",
     "title": "AI Foundation Models, Systems and Applications",
     "url": "https://mobitec.ie.cuhk.edu.hk/ierg5050Fall2025/",
@@ -700,7 +686,7 @@
     "region": "North America",
     "code": "95-711",
     "title": "Learning Generative AI in Software Development",
-    "url": "https://www.heinz.cmu.edu/current-students/courses/95-711",
+    "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=95711&SEMESTER=F25",
     "instructors": [],
     "level": "graduate",
     "year": 2025,

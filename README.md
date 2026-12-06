@@ -45,7 +45,7 @@ The courses on this list teach code generation, testing, program repair, code re
 - [Agentic Software Development](https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=17214&SEMESTER=F26) - Carnegie Mellon University, 17-214 / 17-514. Undergraduate, first offering announced.
 - [AI Tools for Software Development](https://ai-developer-tools.github.io/syllabus/) - Carnegie Mellon University, 17-316/616. Austin Henley, Andrew Begel. Undergraduate and graduate, 2025.
 - [Machine Learning in Production / AI Engineering](https://mlip-cmu.github.io/s2026/) - Carnegie Mellon University, 17-445/17-645/17-745/11-695. Claire Le Goues, Christian Kaestner. Undergraduate and graduate, 2026.
-- [Learning Generative AI in Software Development](https://www.heinz.cmu.edu/current-students/courses/95-711) - Carnegie Mellon University, 95-711. Graduate, 2025.
+- [Learning Generative AI in Software Development](https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=95711&SEMESTER=F25) - Carnegie Mellon University, 95-711. Graduate, 2025.
 - [Neural Code Generation](https://cmu-codegen.github.io/f2025/) - Carnegie Mellon University, LTI 11891. Daniel Fried. Graduate, 2025.
 - [Artificial Intelligence for Software Engineering](https://courses.cs.colostate.edu/cs580b3/syllabus/) - Colorado State University, CS 580B3. Fabio Santos (Fabio De Abreu Santos). Graduate, 2026.
 - [AI for Software Security](https://www.cs.columbia.edu/education/courses/) - Columbia University, COMS 4995 010. Zhou Zhang.
@@ -138,7 +138,6 @@ The courses on this list teach code generation, testing, program repair, code re
 - [Artificial Intelligence in Software Engineering](https://prog-crs.hkust.edu.hk/pgcourse/2025-26/ARIN) - Hong Kong University of Science and Technology, ARIN 5305. Shing-Chi Cheung. Graduate, 2025.
 - [Advanced Software Testing](https://cse.hkust.edu.hk/~dongdong/comp6511b.html) - Hong Kong University of Science and Technology, COMP 6511B. Dongdong She. Graduate, 2024.
 - [Programming Algorithm and Architecture with AI](https://msdm.hkust.edu.hk/curriculum) - Hong Kong University of Science and Technology, MSDM 5051. WANG, Yi. Graduate, first offering announced.
-- [Hands-on GenAI Tools: Application Development Project](https://rgsntl.rgs.cuhk.edu.hk/aqs_prd_applx/Public/tt_dsp_crse_catalog.aspx) - The Chinese University of Hong Kong, IERG3844. YIP Kit Sang Danny. Undergraduate, first offering announced.
 - [AI Foundation Models, Systems and Applications](https://mobitec.ie.cuhk.edu.hk/ierg5050Fall2025/) - The Chinese University of Hong Kong, IERG5050. Wing C. Lau. Graduate, 2025.
 
 #### India
