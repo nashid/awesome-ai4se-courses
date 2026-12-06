@@ -1,6 +1,6 @@
 # Contribution guidelines
 
-Additions, corrections and reports of dead links are welcome. The quickest way to propose a course is the [course suggestion form](https://github.com/nashid/awesome-ai4se-courses/issues/new?template=add-course.yml). A pull request is also welcome if you prefer to edit the files yourself.
+Additions, corrections and reports of dead links are welcome. A course can be proposed through the [course suggestion form](https://github.com/nashid/awesome-ai4se-courses/issues/new?template=add-course.yml) or through a pull request that edits the data files.
 
 ## Inclusion criteria
 

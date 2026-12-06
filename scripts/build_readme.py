@@ -27,7 +27,7 @@ HEADER = """\
 
 > University and online courses that teach the use of AI, large language models and coding agents in software engineering.
 
-The courses on this list teach code generation, testing, program repair, code review, requirements and maintenance with AI, and some teach the engineering of AI-based software systems. Each entry links to a public page of the course and gives the institution, course code, instructors, level and most recent year of offering where that page states them. An entry marked *first offering announced* had a published course page but no completed offering when the page was last checked. The same records are available as JSON in [data/](data/).
+The courses on this list teach code generation, testing, program repair, code review, requirements and maintenance with AI, and some teach the engineering of AI-based software systems. Each entry links to a public page of the course and gives the institution, course code, instructors, level and most recent year of offering where that page states them. An entry marked *first offering announced* had a published course page but no completed offering when the page was read, between July and September 2026. The same records are available as JSON in [data/](data/).
 """
 
 FOOTER = f"""\

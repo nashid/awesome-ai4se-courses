@@ -4,7 +4,7 @@
 
 > University and online courses that teach the use of AI, large language models and coding agents in software engineering.
 
-The courses on this list teach code generation, testing, program repair, code review, requirements and maintenance with AI, and some teach the engineering of AI-based software systems. Each entry links to a public page of the course and gives the institution, course code, instructors, level and most recent year of offering where that page states them. An entry marked *first offering announced* had a published course page but no completed offering when the page was last checked. The same records are available as JSON in [data/](data/).
+The courses on this list teach code generation, testing, program repair, code review, requirements and maintenance with AI, and some teach the engineering of AI-based software systems. Each entry links to a public page of the course and gives the institution, course code, instructors, level and most recent year of offering where that page states them. An entry marked *first offering announced* had a published course page but no completed offering when the page was read, between July and September 2026. The same records are available as JSON in [data/](data/).
 
 ## Contents
 
@@ -40,14 +40,14 @@ The courses on this list teach code generation, testing, program repair, code re
 - [Generative AI](https://www.bu.edu/csmet/files/2025/01/Generative-AI-Syllabus.pdf) - Boston University, MET CS 788. Reza Rawassizadeh.
 - [Large Language Model Applications](https://cmu-llms.org/syllabus/) - Carnegie Mellon University, 11-766. Graduate, 2026.
 - [Large Language Model Systems](https://llmsystem.github.io/llmsystem2025spring/docs/Syllabus) - Carnegie Mellon University, 11-868. Lei Li. Graduate, 2025.
-- [Effective Coding with AI](https://www.cs.cmu.edu/~113/) - Carnegie Mellon University, 15-113. Michael Taylor. Undergraduate and graduate, 2026.
+- [Effective Coding with AI](https://www.cs.cmu.edu/~113/) - Carnegie Mellon University, 15-113. Mike (Michael) Taylor. Undergraduate and graduate, 2026.
 - [Effective Coding with AI, Part 2](https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=15114&SEMESTER=F26) - Carnegie Mellon University, 15-114. Michael Taylor. Undergraduate, first offering announced.
 - [Agentic Software Development](https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=17214&SEMESTER=F26) - Carnegie Mellon University, 17-214 / 17-514. Undergraduate, first offering announced.
 - [AI Tools for Software Development](https://ai-developer-tools.github.io/syllabus/) - Carnegie Mellon University, 17-316/616. Austin Henley, Andrew Begel. Undergraduate and graduate, 2025.
 - [Machine Learning in Production / AI Engineering](https://mlip-cmu.github.io/s2026/) - Carnegie Mellon University, 17-445/17-645/17-745/11-695. Claire Le Goues, Christian Kaestner. Undergraduate and graduate, 2026.
 - [Learning Generative AI in Software Development](https://www.heinz.cmu.edu/current-students/courses/95-711) - Carnegie Mellon University, 95-711. Graduate, 2025.
 - [Neural Code Generation](https://cmu-codegen.github.io/f2025/) - Carnegie Mellon University, LTI 11891. Daniel Fried. Graduate, 2025.
-- [Artificial Intelligence for Software Engineering](https://courses.cs.colostate.edu/cs580b3/syllabus/) - Colorado State University, CS 580B3. Fabio Santos. Graduate, 2026.
+- [Artificial Intelligence for Software Engineering](https://courses.cs.colostate.edu/cs580b3/syllabus/) - Colorado State University, CS 580B3. Fabio Santos (Fabio De Abreu Santos). Graduate, 2026.
 - [AI for Software Security](https://www.cs.columbia.edu/education/courses/) - Columbia University, COMS 4995 010. Zhou Zhang.
 - [Software Engineering in the Era of Machine Learning](https://www.cs.cornell.edu/courses/cs6158/2025fa/) - Cornell University, CS 6158. Saikat Dutta. 2025.
 - [AI-Augmented Software Delivery and Operation](https://my.cdm.depaul.edu/v2/public/Catalog/CourseInfo?Subject=SE&CatalogNbr=341) - DePaul University, SE 341. Undergraduate, first offering announced.
@@ -55,7 +55,7 @@ The courses on this list teach code generation, testing, program repair, code re
 - [GenAI Software Dev. Lifecycles](https://fau.simplesyllabus.com/en-US/doc/w803j6asg/Spring-2026-1-Full-Term-COT-6930-001-Topics-in-Computer-Science?mode=view) - Florida Atlantic University, COT 6930-001. Fernando Koch. Graduate, 2026.
 - [Advanced Topics in Programming Languages](https://synthesis.metareflection.club/syllabus.html) - Harvard University, CS252R. Nada Amin. Graduate, 2023.
 - [Advanced Software Development](https://www.cs.kzoo.edu/cs488/syllabus.html) - Kalamazoo College, COMP 488/490. Alyce Brady. Undergraduate, 2023.
-- [The Missing Semester: Agentic Coding](https://missing.csail.mit.edu/2026/agentic-coding/) - Massachusetts Institute of Technology. 2026.
+- [The Missing Semester: Agentic Coding](https://missing.csail.mit.edu/2026/agentic-coding/) - Massachusetts Institute of Technology. Anish, Jon, Jose. 2026.
 - [Introduction to Program Synthesis](https://people.csail.mit.edu/asolar/SynthesisCourse/index.htm) - Massachusetts Institute of Technology, 6.5130. Armando Solar-Lezama. Graduate, 2025.
 - [AI-Assisted Software Engineering](https://kelloggm.github.io/martinjkellogg.com/teaching/cs485-sp26/) - New Jersey Institute of Technology, CS 485/698. Martin Kellogg. Undergraduate and graduate, 2026.
 - [Generative AI for Software Engineering](https://catalog.ncsu.edu/search/?P=CSC%20421) - North Carolina State University, CSC 421. Bowen Xu. Undergraduate, first offering announced.
@@ -112,7 +112,7 @@ The courses on this list teach code generation, testing, program repair, code re
 - [Machine Learning for Program Analysis](https://cms.cispa.saarland/ml4pa/) - Saarland University. Giancarlo Pellegrino, Cristian Staicu, Thorsten Holz. Undergraduate and graduate, 2022.
 - [AI Coding: Modern Software Development](https://campus.tum.de/tumonline/wbLv.wbShowLVDetail?pStpSpNr=950939076&pSpracheNr=2) - Technical University of Munich, CITHN2015. Chunyang Chen, L. Felder, C. Zerbe, Y. Mao. Undergraduate and graduate, 2026.
 - [Seminar on Solving Complex Tasks using Large Language Models](https://www.uni-mannheim.de/dws/teaching/course-details/courses-for-master-candidates/cs-715-seminar-on-solving-complex-tasks-using-large-language-models/) - University of Mannheim, CS 715. Christian Bizer, Ralph Peeters, Aaron Steiner. Undergraduate and graduate, 2026.
-- [Large Language Models in Software Engineering](https://puls.uni-potsdam.de/qisserver/rds?state=verpublish&publishContainer=lectureContainer&publishid=111327) - University of Potsdam. 2024.
+- [Large Language Models in Software Engineering](https://puls.uni-potsdam.de/qisserver/rds?state=verpublish&publishContainer=lectureContainer&publishid=111327) - University of Potsdam. Devkate. 2024.
 - [Analyzing Software using Deep Learning](https://software-lab.org/teaching/summer2023/asdl/) - University of Stuttgart. Michael Pradel. Graduate, 2023.
 
 #### Netherlands
@@ -137,8 +137,8 @@ The courses on this list teach code generation, testing, program repair, code re
 
 - [Artificial Intelligence in Software Engineering](https://prog-crs.hkust.edu.hk/pgcourse/2025-26/ARIN) - Hong Kong University of Science and Technology, ARIN 5305. Shing-Chi Cheung. Graduate, 2025.
 - [Advanced Software Testing](https://cse.hkust.edu.hk/~dongdong/comp6511b.html) - Hong Kong University of Science and Technology, COMP 6511B. Dongdong She. Graduate, 2024.
-- [Programming Algorithm and Architecture with AI](https://msdm.hkust.edu.hk/curriculum) - Hong Kong University of Science and Technology, MSDM 5051. Yi Wang. Graduate, first offering announced.
-- [Hands-on GenAI Tools: Application Development Project](https://rgsntl.rgs.cuhk.edu.hk/aqs_prd_applx/Public/tt_dsp_crse_catalog.aspx) - The Chinese University of Hong Kong, IERG3844. Danny Yip. Undergraduate, first offering announced.
+- [Programming Algorithm and Architecture with AI](https://msdm.hkust.edu.hk/curriculum) - Hong Kong University of Science and Technology, MSDM 5051. WANG, Yi. Graduate, first offering announced.
+- [Hands-on GenAI Tools: Application Development Project](https://rgsntl.rgs.cuhk.edu.hk/aqs_prd_applx/Public/tt_dsp_crse_catalog.aspx) - The Chinese University of Hong Kong, IERG3844. YIP Kit Sang Danny. Undergraduate, first offering announced.
 - [AI Foundation Models, Systems and Applications](https://mobitec.ie.cuhk.edu.hk/ierg5050Fall2025/) - The Chinese University of Hong Kong, IERG5050. Wing C. Lau. Graduate, 2025.
 
 #### India
@@ -150,7 +150,7 @@ The courses on this list teach code generation, testing, program repair, code re
 - [Addressing Issues in Generative AI System Design and Deployment](https://www.ntu.edu.sg/admissions/continuing-education-programmes/detail/fm-ccds-raai-crgaig-certificate-in-responsible-generative-ai-governance) - Nanyang Technological University, CA6114. Ong Chin Ann, Zhang Jiehuang. Graduate, first offering announced.
 - [Introduction to Program Synthesis](https://wish.wis.ntu.edu.sg/webexe/owa/AUS_SUBJ_CONT.main_display1?acadsem=2025_2&r_course_yr=&r_subj_code=SC5404&boption=Search&acad=2025&semester=2) - Nanyang Technological University, SC5404. Undergraduate, 2025.
 - [Foundations of Software Engineering](https://cs3213-fse.github.io/) - National University of Singapore, CS3213. Abhik Roychoudhury, Yannic Noller. Undergraduate, 2026.
-- [Agentic Software Engineering](https://nusmods.com/courses/CS3227) - National University of Singapore, CS3227. Jin Zhao. Undergraduate, first offering announced for 2026.
+- [Agentic Software Engineering](https://nusmods.com/courses/CS3227) - National University of Singapore, CS3227. ZHAO Jin. Undergraduate, first offering announced for 2026.
 - [Machine Learning Systems](https://mlsys.io/MLsys_25Sem2.html) - National University of Singapore, CS4262/5462. Yao Lu. Undergraduate and graduate, 2026.
 - [Agentic AI Solutions and Development](https://nusmods.com/courses/IS4403) - National University of Singapore, IS4403. Undergraduate, first offering announced.
 - [AI-Driven Software Engineering](https://courses.smu.edu.sg/courses/0033201) - Singapore Management University, SE201. Arne Jonni Suppe. Undergraduate, first offering announced.

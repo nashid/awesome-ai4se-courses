@@ -47,7 +47,7 @@
     "title": "Programming Algorithm and Architecture with AI",
     "url": "https://msdm.hkust.edu.hk/curriculum",
     "instructors": [
-      "Yi Wang"
+      "WANG, Yi"
     ],
     "level": "graduate",
     "year": null,
@@ -61,7 +61,7 @@
     "title": "Hands-on GenAI Tools: Application Development Project",
     "url": "https://rgsntl.rgs.cuhk.edu.hk/aqs_prd_applx/Public/tt_dsp_crse_catalog.aspx",
     "instructors": [
-      "Danny Yip"
+      "YIP Kit Sang Danny"
     ],
     "level": "undergraduate",
     "year": null,
@@ -147,7 +147,7 @@
     "title": "Agentic Software Engineering",
     "url": "https://nusmods.com/courses/CS3227",
     "instructors": [
-      "Jin Zhao"
+      "ZHAO Jin"
     ],
     "level": "undergraduate",
     "year": 2026,
@@ -325,7 +325,9 @@
     "code": null,
     "title": "Large Language Models in Software Engineering",
     "url": "https://puls.uni-potsdam.de/qisserver/rds?state=verpublish&publishContainer=lectureContainer&publishid=111327",
-    "instructors": [],
+    "instructors": [
+      "Devkate"
+    ],
     "level": null,
     "year": 2024,
     "announced": false
@@ -630,7 +632,7 @@
     "title": "Effective Coding with AI",
     "url": "https://www.cs.cmu.edu/~113/",
     "instructors": [
-      "Michael Taylor"
+      "Mike (Michael) Taylor"
     ],
     "level": "undergraduate and graduate",
     "year": 2026,
@@ -726,7 +728,7 @@
     "title": "Artificial Intelligence for Software Engineering",
     "url": "https://courses.cs.colostate.edu/cs580b3/syllabus/",
     "instructors": [
-      "Fabio Santos"
+      "Fabio Santos (Fabio De Abreu Santos)"
     ],
     "level": "graduate",
     "year": 2026,
@@ -835,7 +837,11 @@
     "code": null,
     "title": "The Missing Semester: Agentic Coding",
     "url": "https://missing.csail.mit.edu/2026/agentic-coding/",
-    "instructors": [],
+    "instructors": [
+      "Anish",
+      "Jon",
+      "Jose"
+    ],
     "level": null,
     "year": 2026,
     "announced": false
