@@ -35,11 +35,6 @@ FOOTER = f"""\
 
 Suggestions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first. To propose a course without editing any file, open an [issue](https://github.com/{REPO}/issues/new?template=add-course.yml).
 
-## License
-
-[![CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-
-The list and the files in data/ are licensed under [CC BY 4.0](LICENSE). Course pages and materials remain the property of their authors and institutions, and the list links to them without reproducing them.
 """
 
 
