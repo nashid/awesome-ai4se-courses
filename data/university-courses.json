@@ -1,0 +1,1458 @@
+[
+  {
+    "institution": "Carnegie Mellon University Africa",
+    "country": "Rwanda",
+    "region": "Africa",
+    "code": "04-733",
+    "title": "AIOps: Continuous and Automated IT and AI Monitoring",
+    "url": "https://www.africa.engineering.cmu.edu/academics/courses/04-733.html",
+    "instructors": [],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Hong Kong University of Science and Technology",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "code": "ARIN 5305",
+    "title": "Artificial Intelligence in Software Engineering",
+    "url": "https://prog-crs.hkust.edu.hk/pgcourse/2025-26/ARIN",
+    "instructors": [
+      "Shing-Chi Cheung"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Hong Kong University of Science and Technology",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "code": "COMP 6511B",
+    "title": "Advanced Software Testing",
+    "url": "https://cse.hkust.edu.hk/~dongdong/comp6511b.html",
+    "instructors": [
+      "Dongdong She"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "Hong Kong University of Science and Technology",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "code": "MSDM 5051",
+    "title": "Programming Algorithm and Architecture with AI",
+    "url": "https://msdm.hkust.edu.hk/curriculum",
+    "instructors": [
+      "Yi Wang"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "The Chinese University of Hong Kong",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "code": "IERG3844",
+    "title": "Hands-on GenAI Tools: Application Development Project",
+    "url": "https://rgsntl.rgs.cuhk.edu.hk/aqs_prd_applx/Public/tt_dsp_crse_catalog.aspx",
+    "instructors": [
+      "Danny Yip"
+    ],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "The Chinese University of Hong Kong",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "code": "IERG5050",
+    "title": "AI Foundation Models, Systems and Applications",
+    "url": "https://mobitec.ie.cuhk.edu.hk/ierg5050Fall2025/",
+    "instructors": [
+      "Wing C. Lau"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Indian Institute of Technology Kharagpur",
+    "country": "India",
+    "region": "Asia",
+    "code": "CS20202 / CS29202",
+    "title": "Software Engineering and Software Engineering Laboratory",
+    "url": "https://jibesh.com/teaching_se_2025.html",
+    "instructors": [
+      "Abir Das",
+      "Jibesh Patra",
+      "Debasis Samanta"
+    ],
+    "level": null,
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Nanyang Technological University",
+    "country": "Singapore",
+    "region": "Asia",
+    "code": "CA6114",
+    "title": "Addressing Issues in Generative AI System Design and Deployment",
+    "url": "https://www.ntu.edu.sg/admissions/continuing-education-programmes/detail/fm-ccds-raai-crgaig-certificate-in-responsible-generative-ai-governance",
+    "instructors": [
+      "Ong Chin Ann",
+      "Zhang Jiehuang"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Nanyang Technological University",
+    "country": "Singapore",
+    "region": "Asia",
+    "code": "SC5404",
+    "title": "Introduction to Program Synthesis",
+    "url": "https://wish.wis.ntu.edu.sg/webexe/owa/AUS_SUBJ_CONT.main_display1?acadsem=2025_2&r_course_yr=&r_subj_code=SC5404&boption=Search&acad=2025&semester=2",
+    "instructors": [],
+    "level": "undergraduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "National University of Singapore",
+    "country": "Singapore",
+    "region": "Asia",
+    "code": "CS3213",
+    "title": "Foundations of Software Engineering",
+    "url": "https://cs3213-fse.github.io/",
+    "instructors": [
+      "Abhik Roychoudhury",
+      "Yannic Noller"
+    ],
+    "level": "undergraduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "National University of Singapore",
+    "country": "Singapore",
+    "region": "Asia",
+    "code": "CS3227",
+    "title": "Agentic Software Engineering",
+    "url": "https://nusmods.com/courses/CS3227",
+    "instructors": [
+      "Jin Zhao"
+    ],
+    "level": "undergraduate",
+    "year": 2026,
+    "announced": true
+  },
+  {
+    "institution": "National University of Singapore",
+    "country": "Singapore",
+    "region": "Asia",
+    "code": "CS4262/5462",
+    "title": "Machine Learning Systems",
+    "url": "https://mlsys.io/MLsys_25Sem2.html",
+    "instructors": [
+      "Yao Lu"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "National University of Singapore",
+    "country": "Singapore",
+    "region": "Asia",
+    "code": "IS4403",
+    "title": "Agentic AI Solutions and Development",
+    "url": "https://nusmods.com/courses/IS4403",
+    "instructors": [],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Singapore Management University",
+    "country": "Singapore",
+    "region": "Asia",
+    "code": "SE201",
+    "title": "AI-Driven Software Engineering",
+    "url": "https://courses.smu.edu.sg/courses/0033201",
+    "instructors": [
+      "Arne Jonni Suppe"
+    ],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Aalto University",
+    "country": "Finland",
+    "region": "Europe",
+    "code": "CS-AJ1040",
+    "title": "Software Engineering with Large Language Models",
+    "url": "https://fitech101.aalto.fi/en/courses/software-engineering-with-large-language-models",
+    "instructors": [
+      "Arto Hellas"
+    ],
+    "level": null,
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "Aalto University",
+    "country": "Finland",
+    "region": "Europe",
+    "code": "CS-E4660",
+    "title": "Advanced Topics in Software Systems (sys4bigml)",
+    "url": "https://github.com/rdsea/sys4bigml",
+    "instructors": [
+      "Hong-Linh Truong",
+      "Hong-Tri Nguyen",
+      "Korawit Rupanya"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "CISPA Helmholtz Center for Information Security",
+    "country": "Germany",
+    "region": "Europe",
+    "code": null,
+    "title": "Autonomous Offensive Security",
+    "url": "https://cms.cispa.saarland/aos_wise26/",
+    "instructors": [
+      "Giancarlo Pellegrino"
+    ],
+    "level": "undergraduate and graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Hasso Plattner Institute",
+    "country": "Germany",
+    "region": "Europe",
+    "code": null,
+    "title": "AI in Software Engineering",
+    "url": "https://hpi.de/en/studies/during-your-studies/courses/software-systems-engineering-ma/course/sose-24-3985-ai-in-software-engineering.html",
+    "instructors": [
+      "Robert Hirschfeld",
+      "Toni Mattis"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "Hasso Plattner Institute",
+    "country": "Germany",
+    "region": "Europe",
+    "code": null,
+    "title": "Machine Learning for Software Engineering",
+    "url": "https://hpi.de/studium/im-studium/lehrveranstaltungen/it-systems-engineering-ma/lehrveranstaltung/wise-23-24-3885-machine-learning-for-software-engineering.html",
+    "instructors": [
+      "Holger Giese",
+      "Christian Medeiros Adriano",
+      "Iqra Zafar",
+      "Matthias Barkowsky"
+    ],
+    "level": "graduate",
+    "year": 2023,
+    "announced": false
+  },
+  {
+    "institution": "Saarland University",
+    "country": "Germany",
+    "region": "Europe",
+    "code": null,
+    "title": "Machine Learning for Program Analysis",
+    "url": "https://cms.cispa.saarland/ml4pa/",
+    "instructors": [
+      "Giancarlo Pellegrino",
+      "Cristian Staicu",
+      "Thorsten Holz"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2022,
+    "announced": false
+  },
+  {
+    "institution": "Technical University of Munich",
+    "country": "Germany",
+    "region": "Europe",
+    "code": "CITHN2015",
+    "title": "AI Coding: Modern Software Development",
+    "url": "https://campus.tum.de/tumonline/wbLv.wbShowLVDetail?pStpSpNr=950939076&pSpracheNr=2",
+    "instructors": [
+      "Chunyang Chen",
+      "L. Felder",
+      "C. Zerbe",
+      "Y. Mao"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Mannheim",
+    "country": "Germany",
+    "region": "Europe",
+    "code": "CS 715",
+    "title": "Seminar on Solving Complex Tasks using Large Language Models",
+    "url": "https://www.uni-mannheim.de/dws/teaching/course-details/courses-for-master-candidates/cs-715-seminar-on-solving-complex-tasks-using-large-language-models/",
+    "instructors": [
+      "Christian Bizer",
+      "Ralph Peeters",
+      "Aaron Steiner"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Potsdam",
+    "country": "Germany",
+    "region": "Europe",
+    "code": null,
+    "title": "Large Language Models in Software Engineering",
+    "url": "https://puls.uni-potsdam.de/qisserver/rds?state=verpublish&publishContainer=lectureContainer&publishid=111327",
+    "instructors": [],
+    "level": null,
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "University of Stuttgart",
+    "country": "Germany",
+    "region": "Europe",
+    "code": null,
+    "title": "Analyzing Software using Deep Learning",
+    "url": "https://software-lab.org/teaching/summer2023/asdl/",
+    "instructors": [
+      "Michael Pradel"
+    ],
+    "level": "graduate",
+    "year": 2023,
+    "announced": false
+  },
+  {
+    "institution": "Delft University of Technology",
+    "country": "Netherlands",
+    "region": "Europe",
+    "code": "CS4570",
+    "title": "Machine Learning for Software Engineering",
+    "url": "https://malihehizadi.github.io/ml4se/",
+    "instructors": [
+      "Maliheh Izadi"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "Delft University of Technology",
+    "country": "Netherlands",
+    "region": "Europe",
+    "code": "CS4580",
+    "title": "Automated Software Testing",
+    "url": "https://curriculum.tudelft.nl/publisher/api/v0/courses/items/34148",
+    "instructors": [
+      "A. Panichella",
+      "M.J.G. Olsthoorn"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Delft University of Technology",
+    "country": "Netherlands",
+    "region": "Europe",
+    "code": "IN4334",
+    "title": "Machine Learning for Software Engineering",
+    "url": "https://web.archive.org/web/20260421003141/https://gousios.org/courses/ml4se/",
+    "instructors": [
+      "Georgios Gousios",
+      "Maliheh Izadi"
+    ],
+    "level": "graduate",
+    "year": 2022,
+    "announced": false
+  },
+  {
+    "institution": "Leiden University",
+    "country": "Netherlands",
+    "region": "Europe",
+    "code": null,
+    "title": "Agentic Large Language Models",
+    "url": "https://agenticllms.liacs.nl/",
+    "instructors": [
+      "Max van Duijn",
+      "Michiel van der Meer",
+      "Aske Plaat",
+      "Niki van Stein"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Linköping University",
+    "country": "Sweden",
+    "region": "Europe",
+    "code": "800",
+    "title": "Large Language Models for Software Engineering",
+    "url": "https://www.ida.liu.se/edu/grad/course/800/",
+    "instructors": [
+      "José Antonio Hernández López",
+      "Dániel Varró"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": false
+  },
+  {
+    "institution": "University of Reading",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "code": "CSMASC",
+    "title": "AI Software on the Cloud",
+    "url": "https://www.reading.ac.uk/modules/documents?acyear=2025/6&modcode=CSMASC&schoolcode=MPS+CS%7CMPS+MATHST%7CMPS+MET",
+    "instructors": [
+      "Lily Sun"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of York",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "code": "COM00071H",
+    "title": "Engineering LLM-Based Agents and Applications",
+    "url": "https://www.york.ac.uk/students/studying/manage/programmes/module-catalogue/module/COM00071H/2026-27",
+    "instructors": [],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "GenAI in CS Education Consortium",
+    "country": "Multinational",
+    "region": "Multinational",
+    "code": null,
+    "title": "Introduction to Software Engineering with GenAI",
+    "url": "https://www.teachcswithai.org/resources/introduction-software-engineering-genai",
+    "instructors": [],
+    "level": null,
+    "year": null,
+    "announced": false
+  },
+  {
+    "institution": "Concordia University",
+    "country": "Canada",
+    "region": "North America",
+    "code": "SOEN 6121",
+    "title": "Generative Artificial Intelligence (GenAI) for Software Engineering",
+    "url": "https://github.com/REALISELab/GenAI4SE-course",
+    "instructors": [
+      "Diego Elias Damasceno Costa"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of British Columbia",
+    "country": "Canada",
+    "region": "North America",
+    "code": "CPSC 528L",
+    "title": "Software Engineering Tools in the Era of LLMs",
+    "url": "https://www.carolemieux.com/teaching/CPSC528L_2026w2.html",
+    "instructors": [
+      "Caroline Lemieux"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "University of British Columbia Okanagan",
+    "country": "Canada",
+    "region": "North America",
+    "code": "COSC_O 413",
+    "title": "AI for Software Engineering",
+    "url": "https://okanagan.calendar.ubc.ca/course-descriptions/subject/cosco",
+    "instructors": [],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "University of Waterloo",
+    "country": "Canada",
+    "region": "North America",
+    "code": "CS 398",
+    "title": "Coding with AI",
+    "url": "https://cs.uwaterloo.ca/~m2nagapp/courses/CS398/1265/",
+    "instructors": [
+      "Mei Nagappan"
+    ],
+    "level": "undergraduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Waterloo",
+    "country": "Canada",
+    "region": "North America",
+    "code": "CS 846 SEM 001",
+    "title": "Machine Learning for Software Engineering",
+    "url": "https://pengyunie.github.io/cs846mlse-1265/",
+    "instructors": [
+      "Pengyu Nie"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Waterloo",
+    "country": "Canada",
+    "region": "North America",
+    "code": "CS 846 SEM 002",
+    "title": "LLMs for Software Engineering",
+    "url": "https://cs.uwaterloo.ca/~m2nagapp/courses/CS846/1261/",
+    "instructors": [
+      "Mei Nagappan"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Waterloo",
+    "country": "Canada",
+    "region": "North America",
+    "code": "CS 846 SEM 002",
+    "title": "Software Engineering for Big Data and Artificial Intelligence",
+    "url": "https://cs.uwaterloo.ca/~palencar/cs846/",
+    "instructors": [
+      "Paulo Alencar"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Waterloo",
+    "country": "Canada",
+    "region": "North America",
+    "code": "CS 846 SEM 003",
+    "title": "Formal Methods Meets Artificial Intelligence",
+    "url": "https://federico.morarocha.ca/CS846-FMxAI/",
+    "instructors": [
+      "Federico Mora"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "University of Waterloo",
+    "country": "Canada",
+    "region": "North America",
+    "code": "ECE 750 Topic 41",
+    "title": "Software Analysis and Engineering with Large Language Models",
+    "url": "https://uwaterloo.ca/electrical-computer-engineering/sites/default/files/uploads/documents/software-analysis-and-engineering-with-large-language-models.pdf",
+    "instructors": [
+      "Jialu Zhang"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Boston University",
+    "country": "United States",
+    "region": "North America",
+    "code": "MET CS 788",
+    "title": "Generative AI",
+    "url": "https://www.bu.edu/csmet/files/2025/01/Generative-AI-Syllabus.pdf",
+    "instructors": [
+      "Reza Rawassizadeh"
+    ],
+    "level": null,
+    "year": null,
+    "announced": false
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "11-766",
+    "title": "Large Language Model Applications",
+    "url": "https://cmu-llms.org/syllabus/",
+    "instructors": [],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "11-868",
+    "title": "Large Language Model Systems",
+    "url": "https://llmsystem.github.io/llmsystem2025spring/docs/Syllabus",
+    "instructors": [
+      "Lei Li"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "15-113",
+    "title": "Effective Coding with AI",
+    "url": "https://www.cs.cmu.edu/~113/",
+    "instructors": [
+      "Michael Taylor"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "15-114",
+    "title": "Effective Coding with AI, Part 2",
+    "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=15114&SEMESTER=F26",
+    "instructors": [
+      "Michael Taylor"
+    ],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "17-214 / 17-514",
+    "title": "Agentic Software Development",
+    "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=17214&SEMESTER=F26",
+    "instructors": [],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "17-316/616",
+    "title": "AI Tools for Software Development",
+    "url": "https://ai-developer-tools.github.io/syllabus/",
+    "instructors": [
+      "Austin Henley",
+      "Andrew Begel"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "17-445/17-645/17-745/11-695",
+    "title": "Machine Learning in Production / AI Engineering",
+    "url": "https://mlip-cmu.github.io/s2026/",
+    "instructors": [
+      "Claire Le Goues",
+      "Christian Kaestner"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "95-711",
+    "title": "Learning Generative AI in Software Development",
+    "url": "https://www.heinz.cmu.edu/current-students/courses/95-711",
+    "instructors": [],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Carnegie Mellon University",
+    "country": "United States",
+    "region": "North America",
+    "code": "LTI 11891",
+    "title": "Neural Code Generation",
+    "url": "https://cmu-codegen.github.io/f2025/",
+    "instructors": [
+      "Daniel Fried"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Colorado State University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 580B3",
+    "title": "Artificial Intelligence for Software Engineering",
+    "url": "https://courses.cs.colostate.edu/cs580b3/syllabus/",
+    "instructors": [
+      "Fabio Santos"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "Columbia University",
+    "country": "United States",
+    "region": "North America",
+    "code": "COMS 4995 010",
+    "title": "AI for Software Security",
+    "url": "https://www.cs.columbia.edu/education/courses/",
+    "instructors": [
+      "Zhou Zhang"
+    ],
+    "level": null,
+    "year": null,
+    "announced": false
+  },
+  {
+    "institution": "Cornell University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 6158",
+    "title": "Software Engineering in the Era of Machine Learning",
+    "url": "https://www.cs.cornell.edu/courses/cs6158/2025fa/",
+    "instructors": [
+      "Saikat Dutta"
+    ],
+    "level": null,
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "DePaul University",
+    "country": "United States",
+    "region": "North America",
+    "code": "SE 341",
+    "title": "AI-Augmented Software Delivery and Operation",
+    "url": "https://my.cdm.depaul.edu/v2/public/Catalog/CourseInfo?Subject=SE&CatalogNbr=341",
+    "instructors": [],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "DePaul University",
+    "country": "United States",
+    "region": "North America",
+    "code": "SE 488",
+    "title": "AI-Driven Software Development",
+    "url": "https://my.cdm.depaul.edu/v2/public/Catalog/CourseInfo?CrseId=017122",
+    "instructors": [
+      "Wael Kessentini"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Florida Atlantic University",
+    "country": "United States",
+    "region": "North America",
+    "code": "COT 6930-001",
+    "title": "GenAI Software Dev. Lifecycles",
+    "url": "https://fau.simplesyllabus.com/en-US/doc/w803j6asg/Spring-2026-1-Full-Term-COT-6930-001-Topics-in-Computer-Science?mode=view",
+    "instructors": [
+      "Fernando Koch"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "Harvard University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS252R",
+    "title": "Advanced Topics in Programming Languages",
+    "url": "https://synthesis.metareflection.club/syllabus.html",
+    "instructors": [
+      "Nada Amin"
+    ],
+    "level": "graduate",
+    "year": 2023,
+    "announced": false
+  },
+  {
+    "institution": "Kalamazoo College",
+    "country": "United States",
+    "region": "North America",
+    "code": "COMP 488/490",
+    "title": "Advanced Software Development",
+    "url": "https://www.cs.kzoo.edu/cs488/syllabus.html",
+    "instructors": [
+      "Alyce Brady"
+    ],
+    "level": "undergraduate",
+    "year": 2023,
+    "announced": false
+  },
+  {
+    "institution": "Massachusetts Institute of Technology",
+    "country": "United States",
+    "region": "North America",
+    "code": null,
+    "title": "The Missing Semester: Agentic Coding",
+    "url": "https://missing.csail.mit.edu/2026/agentic-coding/",
+    "instructors": [],
+    "level": null,
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "Massachusetts Institute of Technology",
+    "country": "United States",
+    "region": "North America",
+    "code": "6.5130",
+    "title": "Introduction to Program Synthesis",
+    "url": "https://people.csail.mit.edu/asolar/SynthesisCourse/index.htm",
+    "instructors": [
+      "Armando Solar-Lezama"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "New Jersey Institute of Technology",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 485/698",
+    "title": "AI-Assisted Software Engineering",
+    "url": "https://kelloggm.github.io/martinjkellogg.com/teaching/cs485-sp26/",
+    "instructors": [
+      "Martin Kellogg"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "North Carolina State University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSC 421",
+    "title": "Generative AI for Software Engineering",
+    "url": "https://catalog.ncsu.edu/search/?P=CSC%20421",
+    "instructors": [
+      "Bowen Xu"
+    ],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "North Carolina State University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSC 491/591 (013)",
+    "title": "Software Engineering and AI",
+    "url": "https://github.com/txt/seai26spr/blob/main/docs/lect/syllabus.md",
+    "instructors": [
+      "Tim Menzies"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "North Carolina State University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSC 591 / CSC 791",
+    "title": "Generative AI for Software Engineering (GAI4SE)",
+    "url": "https://gai4se.github.io/",
+    "instructors": [
+      "Bowen Xu"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "North Carolina State University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSC 591 / CSC 791 003",
+    "title": "Trustworthy AI for Software Engineering",
+    "url": "https://wolfware.ncsu.edu/courses/details/?sis_id=SIS:2026:8:1:CSC:591:003",
+    "instructors": [
+      "Bowen Xu"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "North Carolina State University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSC 591-021 / CSC 791-021",
+    "title": "Automated Software Engineering",
+    "url": "https://github.com/txt/ase23/blob/main/docs/syllabus.md",
+    "instructors": [
+      "Tim Menzies"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "North Carolina State University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSC 591/791-029",
+    "title": "GenAI for Software Evolution and Maintenance",
+    "url": "https://wolfware.ncsu.edu/courses/details/?sis_id=SIS%3A2026%3A8%3A1%3ACSC%3A591%3A029",
+    "instructors": [
+      "Wesley Klewerton Guez Assuncao"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "Northeastern University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 7180",
+    "title": "Vibe Coding: AI-Assisted Software Engineering",
+    "url": "https://johnguerra.co/classes/aiCoding_spring_2026/",
+    "instructors": [
+      "John Alexis Guerra Gomez"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "Northeastern University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 7290",
+    "title": "LLM Lab: Product Development for Large Language Models",
+    "url": "https://github.com/altdeep/LLM-Lab/blob/main/NEU_syllabus.md",
+    "instructors": [
+      "Robert Osazuwa Ness"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": false
+  },
+  {
+    "institution": "Northwestern University",
+    "country": "United States",
+    "region": "North America",
+    "code": "COMP_SCI 397",
+    "title": "Applied AI for Software Development",
+    "url": "https://www.mccormick.northwestern.edu/computer-science/academics/courses/descriptions/397-6.html",
+    "instructors": [
+      "Hamilton Murrah"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Purdue University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 59300ASE",
+    "title": "AI-Assisted Software Engineering",
+    "url": "https://tianyi-zhang.github.io/files/CS59200_AI_Assisted_Software_Engineering_Syllabus.pdf",
+    "instructors": [
+      "Tianyi Zhang"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "Stanford University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS146S",
+    "title": "The Modern Software Developer",
+    "url": "https://themodernsoftware.dev/",
+    "instructors": [
+      "Mihail Eric"
+    ],
+    "level": "undergraduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Stanford University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS329A",
+    "title": "Self-Improving AI Agents",
+    "url": "https://cs329a.stanford.edu/",
+    "instructors": [
+      "Aakanksha Chowdhery",
+      "Azalia Mirhoseini"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of California, Berkeley",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS194-196 / CS294-196",
+    "title": "Large Language Model Agents",
+    "url": "https://rdi.berkeley.edu/llm-agents/f24",
+    "instructors": [
+      "Dawn Song",
+      "Xinyun Chen"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "University of California, Berkeley",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS294-196 / CS194-196",
+    "title": "Agentic AI",
+    "url": "https://rdi.berkeley.edu/agentic-ai/f25",
+    "instructors": [
+      "Dawn Song"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of California, Irvine",
+    "country": "United States",
+    "region": "North America",
+    "code": "SWE 270P",
+    "title": "Engineering Artificial Intelligence Software",
+    "url": "https://catalogue.uci.edu/allcourses/swe/",
+    "instructors": [],
+    "level": "graduate",
+    "year": null,
+    "announced": false
+  },
+  {
+    "institution": "University of California, San Diego",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSE 190 / CSE 291P",
+    "title": "Generative AI and Programming",
+    "url": "https://ucsd-cse-115-215.github.io/sp26/index.html",
+    "instructors": [
+      "Nadia Polikarpova",
+      "Joe Gibbs Politz"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of California, San Diego",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSE 291",
+    "title": "Program Synthesis",
+    "url": "https://github.com/nadia-polikarpova/cse291-program-synthesis/wiki/Home",
+    "instructors": [
+      "Nadia Polikarpova"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "University of Chicago",
+    "country": "United States",
+    "region": "North America",
+    "code": "CMSC 25750/35750",
+    "title": "Large Language Models",
+    "url": "https://uchicago-llm-course.github.io/",
+    "instructors": [
+      "Chenhao Tan"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Colorado Boulder",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSCI 7000-011",
+    "title": "GenAI-powered Software Engineering",
+    "url": "https://danny.cs.colorado.edu/courses/csci7000-011_F25/syllabus.html",
+    "instructors": [
+      "Danny Dig"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of Illinois Urbana-Champaign",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 521 FML",
+    "title": "FM and ML in Pgm Systems",
+    "url": "https://cs521fa25.netlify.app/",
+    "instructors": [
+      "Gagandeep Singh"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of Illinois Urbana-Champaign",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 527",
+    "title": "Software Testing and Analysis",
+    "url": "https://courses.illinois.edu/schedule/2026/fall/CS/527",
+    "instructors": [
+      "Yiling Lou"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "University of Illinois Urbana-Champaign",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 598",
+    "title": "Software Engineering with LLM Agents",
+    "url": "https://github.com/lingming/software-agents",
+    "instructors": [
+      "Lingming Zhang"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Illinois Urbana-Champaign",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 598 JBR/JCR",
+    "title": "ML for Software Engineering",
+    "url": "https://siebelschool.illinois.edu/academics/courses/cs598jbr",
+    "instructors": [
+      "Reyhaneh Jabbarvand"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of Illinois Urbana-Champaign",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 598 LAC (CS 598 LAS)",
+    "title": "LLM-assist & Agentic Softw Eng",
+    "url": "https://siebelschool.illinois.edu/academics/courses/cs598lac",
+    "instructors": [
+      "Reyhaneh Jabbarvand"
+    ],
+    "level": "graduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "University of Illinois Urbana-Champaign",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS598LMZ",
+    "title": "Software Quality Assurance with Generative AI",
+    "url": "https://lingming.cs.illinois.edu/courses/cs598lmz-s25.html",
+    "instructors": [
+      "Lingming Zhang"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of Maryland, College Park",
+    "country": "United States",
+    "region": "North America",
+    "code": "CMSC398Z",
+    "title": "Effective Use of AI Coding Assistants and Agents",
+    "url": "https://www.cs.umd.edu/class/fall2025/cmsc398z/",
+    "instructors": [
+      "Bill Pugh",
+      "Derek Willis"
+    ],
+    "level": "undergraduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of Memphis",
+    "country": "United States",
+    "region": "North America",
+    "code": "COMP 4991/6991",
+    "title": "AI Tools for Software Development",
+    "url": "https://ai4sd-s26-memphis.github.io/syllabus/",
+    "instructors": [
+      "Scott Fleming"
+    ],
+    "level": "undergraduate and graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Michigan",
+    "country": "United States",
+    "region": "North America",
+    "code": "EECS 498-016",
+    "title": "Applied Agentic Software Engineering",
+    "url": "https://eecs498-aase.github.io/syllabus.html",
+    "instructors": [
+      "Marcus Darden"
+    ],
+    "level": null,
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "University of North Carolina at Chapel Hill",
+    "country": "United States",
+    "region": "North America",
+    "code": "COMP 423",
+    "title": "Foundations of Software Engineering",
+    "url": "https://comp423-26s.github.io/resources/syllabus/",
+    "instructors": [
+      "Kris Jordan"
+    ],
+    "level": "undergraduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Tennessee, Knoxville",
+    "country": "United States",
+    "region": "North America",
+    "code": "COSC 650",
+    "title": "Advanced Applications of Large Language Models: Assistants, Agents & RAG",
+    "url": "https://github.com/Wildertrek/AA-LLM-Course",
+    "instructors": [
+      "Jens Gregor",
+      "Joseph Raetano"
+    ],
+    "level": "graduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of Texas at Dallas",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 6301.005",
+    "title": "AI and Software Security",
+    "url": "https://dox.utdallas.edu/syl136971",
+    "instructors": [
+      "Xinda Wang"
+    ],
+    "level": "graduate",
+    "year": 2023,
+    "announced": false
+  },
+  {
+    "institution": "University of Texas at Dallas",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 7301.001",
+    "title": "Software Engineering for ML Systems",
+    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJPZIM8KQX9_bSh5EKVXc0r5kbjReSbWaTrsqonJJL8he5zZIheRZ1AqqiBANrhmUzz6w9cQExNqjb/pubhtml",
+    "instructors": [
+      "Wei Yang"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "University of Utah",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 3960 003",
+    "title": "Vibe Coding",
+    "url": "https://github.com/utah-cs3960-sp26/syllabus/blob/main/syllabus.md",
+    "instructors": [
+      "John Regehr",
+      "Pavel Panchekha",
+      "Yumeng He"
+    ],
+    "level": "undergraduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Virginia",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 4501",
+    "title": "Software Engineering and LLMs",
+    "url": "https://www.cs.virginia.edu/~se4ja/files/seLLMs.html",
+    "instructors": [
+      "Sebastian Elbaum"
+    ],
+    "level": "undergraduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "University of Washington",
+    "country": "United States",
+    "region": "North America",
+    "code": "CSE 490A2",
+    "title": "AI-Assisted Software Development",
+    "url": "https://courses.cs.washington.edu/courses/cse490a2/25au/",
+    "instructors": [
+      "Michael Ernst"
+    ],
+    "level": "undergraduate",
+    "year": 2025,
+    "announced": false
+  },
+  {
+    "institution": "Vanderbilt University",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 8395",
+    "title": "Advanced Topics in Software Engineering",
+    "url": "https://huang.isis.vanderbilt.edu/cs8395/",
+    "instructors": [
+      "Yu Huang"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "Virginia Tech",
+    "country": "United States",
+    "region": "North America",
+    "code": "CS 5914",
+    "title": "AI Tools for Software Delivery",
+    "url": "https://hosting.cs.vt.edu/specialtopics/graduate/spring24/5914-atkinson.html",
+    "instructors": [
+      "Steven Atkinson"
+    ],
+    "level": "graduate",
+    "year": 2024,
+    "announced": false
+  },
+  {
+    "institution": "Washington University in St. Louis",
+    "country": "United States",
+    "region": "North America",
+    "code": "T81-559",
+    "title": "Applications of Generative AI and Large Language Models",
+    "url": "https://s3.us-east-1.amazonaws.com/data.heatonresearch.com/wustl/syllabus/syllabus-t81-559-current.pdf",
+    "instructors": [
+      "Jeff Heaton"
+    ],
+    "level": null,
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "CQUniversity Australia",
+    "country": "Australia",
+    "region": "Oceania",
+    "code": "COIT12204",
+    "title": "AI-Assisted Software Development",
+    "url": "https://handbook.cqu.edu.au/he/units/view/COIT12204",
+    "instructors": [],
+    "level": "undergraduate",
+    "year": 2026,
+    "announced": true
+  },
+  {
+    "institution": "Monash University",
+    "country": "Australia",
+    "region": "Oceania",
+    "code": "FIT4043",
+    "title": "Advanced Topics in Software Engineering",
+    "url": "https://handbook.monash.edu/2026/units/FIT4043",
+    "instructors": [],
+    "level": "undergraduate",
+    "year": null,
+    "announced": true
+  },
+  {
+    "institution": "University of Melbourne",
+    "country": "Australia",
+    "region": "Oceania",
+    "code": "COMP90082",
+    "title": "Software Project",
+    "url": "https://handbook.unimelb.edu.au/2026/subjects/comp90082",
+    "instructors": [
+      "Michael Fu"
+    ],
+    "level": "graduate",
+    "year": 2026,
+    "announced": false
+  },
+  {
+    "institution": "University of Auckland",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "code": "ENGGEN 720",
+    "title": "Applied AI for Engineers",
+    "url": "https://www.online.auckland.ac.nz/engineering/applied-ai-for-engineers/",
+    "instructors": [],
+    "level": "graduate",
+    "year": null,
+    "announced": false
+  }
+]

@@ -1,0 +1,58 @@
+name: Suggest a course
+description: Propose a university or online course for the list.
+title: "Add course: "
+labels: ["new course"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Course page
+      description: Public page that names the course and describes its content, such as a syllabus or course website.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Course title
+    validations:
+      required: true
+  - type: input
+    id: institution
+    attributes:
+      label: University or provider
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Course code
+      description: Leave empty if the course has none.
+  - type: input
+    id: instructors
+    attributes:
+      label: Instructors
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - Undergraduate
+        - Graduate
+        - Undergraduate and graduate
+        - Online course
+        - Not stated
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Most recent offering
+      description: Year of the most recent offering, or the announced first offering.
+  - type: textarea
+    id: fit
+    attributes:
+      label: Fit with the list
+      description: Which software engineering tasks does the course teach with AI, LLMs or coding agents?
+    validations:
+      required: true
