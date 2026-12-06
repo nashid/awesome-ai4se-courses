@@ -16,7 +16,7 @@ Instructors are welcome to submit their own courses.
 
 ## Entry format
 
-Edit `README.md` directly. A university entry goes in alphabetical order of institution under its country, and an online entry goes at the end of its group. A university entry gives the course title as the link text, then the institution and course code, the instructors, and the level with the year of the most recent offering:
+Edit `README.md` directly. A university entry goes in alphabetical order of institution under its country, and an online entry goes at the end of its group. Each university entry gives the course title as the link text, then the institution and course code, the instructors, and the level with the year of the most recent offering:
 
 ```
 - [Neural Code Generation](https://cmu-codegen.github.io/f2025/) - Carnegie Mellon University, LTI 11891. Daniel Fried. Graduate, 2025.
