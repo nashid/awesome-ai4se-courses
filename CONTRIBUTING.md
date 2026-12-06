@@ -1,6 +1,6 @@
 # Contribution guidelines
 
-Additions, corrections and reports of dead links are welcome. A course can be proposed through the [course suggestion form](https://github.com/nashid/awesome-ai4se-courses/issues/new?template=add-course.yml) or through a pull request that edits the data files.
+Additions, corrections and reports of dead links are welcome. A course can be proposed through the [course suggestion form](https://github.com/nashid/awesome-ai4se-courses/issues/new?template=add-course.yml) or through a pull request that edits `README.md`.
 
 ## Inclusion criteria
 
@@ -14,33 +14,22 @@ An online course is listed when it comes from a university, a recognized trainin
 
 Instructors are welcome to submit their own courses.
 
-## Editing the files
+## Entry format
 
-The README is generated. Do not edit it by hand.
+Edit `README.md` directly. A university entry goes in alphabetical order of institution under its country, and an online entry goes at the end of its group. A university entry gives the course title as the link text, then the institution and course code, the instructors, and the level with the year of the most recent offering:
 
-1. Add or change the record in `data/university-courses.json` or `data/online-courses.json`.
-2. Run `python3 scripts/build_readme.py`. It needs Python 3.9 or later and no packages.
-3. Commit both the data file and `README.md` in the same pull request.
+```
+- [Neural Code Generation](https://cmu-codegen.github.io/f2025/) - Carnegie Mellon University, LTI 11891. Daniel Fried. Graduate, 2025.
+```
 
-A university record has these fields:
+Leave out any part the course page does not state rather than inferring it. A course whose page announces it before any offering has finished ends with `first offering announced`, or `first offering announced for 2027` when the page gives the year. An online entry gives the provider only:
 
-| Field | Content |
-| --- | --- |
-| `institution` | Full name of the university, without department or campus details unless the campus is a separate institution |
-| `country` | Country of the institution |
-| `region` | One of North America, Europe, Asia, Oceania, Africa, Multinational |
-| `code` | Course code as the page gives it, or `null` |
-| `title` | Course title as the page gives it, without the code |
-| `url` | The public page the entry rests on, preferably the syllabus or course website |
-| `instructors` | Names as the page gives them; an empty list if the page names nobody |
-| `level` | `undergraduate`, `graduate`, `undergraduate and graduate`, or `null` |
-| `year` | Year of the most recent offering the page shows, or `null` |
-| `announced` | `true` if the page announces the course but no offering has finished yet |
+```
+- [Machine Learning in Production](https://www.deeplearning.ai/courses/machine-learning-in-production) - DeepLearning.AI.
+```
 
-An online record has `group`, `title`, `provider` and `url`.
-
-Records follow what the course page states. A field the page does not state stays `null` rather than being inferred.
+The link should point to the syllabus or course website where one exists, and to a catalog entry otherwise. Names follow the course page, without titles such as Dr. or Prof.
 
 ## Checks
 
-Every pull request runs the README check and [awesome-lint](https://github.com/sindresorhus/awesome-lint). Links are checked weekly, and a dead link opens an issue.
+Every pull request runs [awesome-lint](https://github.com/sindresorhus/awesome-lint). Links are checked weekly, and a dead link opens an issue.
